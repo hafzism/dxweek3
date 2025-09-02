@@ -1,0 +1,24 @@
+body{
+margin: 0;
+padding: 0;
+background-color: aqua;
+width: 100vw;
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+*{
+    font-size: 30px;
+}
+.main-container{
+    background-color: azure;
+    padding: 20px;
+    border: 1px solid #ddd; 
+    border-radius: 12px;
+
+}
+button{
+    background-color: red;
+    color: wheat;
+}
